@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mechamod",
+  "version": "${version}",
+  "name": "Mechamod",
+  "description": "Mechas con animaciones espectaculares y buena optimización.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mechamod.MechaMod"],
+    "client": ["com.mechamod.client.MechaModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": "*"
+  }
+}
